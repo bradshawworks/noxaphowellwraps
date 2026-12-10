@@ -1,0 +1,566 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>No Xap Howell Wraps | Hazlehurst, GA</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Anton (Street Poster Display), Lobster (Logo Retro Script), Space Grotesk (Clean Architectural Sans) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Lobster&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            red: '#9B1C1C',      // Deep Crimson matching logo.jpg
+                            brightred: '#DC2626',// Highlight Crimson
+                            darkred: '#681010',  // Shadow Crimson
+                            slate: '#6B7280',    // Roof/Siding Gray matching logo.jpg
+                            asphalt: '#0D0D0F',  // Deep Urban Charcoal
+                            concrete: '#16161A', // Layered Matte Concrete
+                            chalk: '#F8F8F8',    // Stark Crisp White
+                        }
+                    },
+                    fontFamily: {
+                        display: ['"Anton"', 'sans-serif'],
+                        script: ['"Lobster"', 'cursive'],
+                        sans: ['"Space Grotesk"', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Subtle Urban Concrete Grain Overlay */
+        .concrete-texture {
+            background-color: #0D0D0F;
+            background-image: 
+                radial-gradient(rgba(255, 255, 255, 0.04) 1px, transparent 0),
+                radial-gradient(rgba(155, 28, 28, 0.08) 1px, transparent 0);
+            background-size: 28px 28px;
+            background-position: 0 0, 14px 14px;
+        }
+
+        /* Architectural Horizontal Vinyl Siding Linework */
+        .siding-lines {
+            background-image: repeating-linear-gradient(
+                to bottom,
+                transparent,
+                transparent 34px,
+                rgba(107, 114, 128, 0.14) 35px,
+                rgba(0, 0, 0, 0.45) 36px
+            );
+        }
+
+        /* Diagonal Section Clip Paths */
+        .clip-slash-bottom {
+            clip-path: polygon(0 0, 100% 0, 100% 93%, 0 100%);
+        }
+        .clip-slash-top {
+            clip-path: polygon(0 6%, 100% 0, 100% 100%, 0 100%);
+        }
+
+        /* Kinetic Marquee Ticker */
+        @keyframes marqueeScroll {
+            0% { transform: translateX(0%); }
+            100% { transform: translateX(-50%); }
+        }
+        .animate-marquee {
+            display: flex;
+            width: max-content;
+            animation: marqueeScroll 22s linear infinite;
+        }
+        .animate-marquee:hover {
+            animation-play-state: paused;
+        }
+
+        /* Wheatpaste / Masking Tape Decal Effect */
+        .tape-strip {
+            background: rgba(248, 248, 248, 0.18);
+            backdrop-filter: blur(4px);
+            border-left: 1px dashed rgba(255, 255, 255, 0.35);
+            border-right: 1px dashed rgba(255, 255, 255, 0.35);
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+        }
+
+        /* Hard Offset Poster Shadow */
+        .poster-shadow {
+            box-shadow: 10px 10px 0px #9B1C1C;
+            transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+        .poster-shadow:hover {
+            box-shadow: 14px 14px 0px #DC2626;
+        }
+
+        .poster-shadow-white {
+            box-shadow: -10px 10px 0px #F8F8F8;
+            transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+        .poster-shadow-white:hover {
+            box-shadow: -14px 14px 0px #9B1C1C;
+        }
+    </style>
+</head>
+<body class="concrete-texture text-brand-chalk font-sans antialiased selection:bg-brand-red selection:text-white overflow-x-hidden">
+
+    <!-- Floating Minimalist Street-Nav (No Heavy Bar) -->
+    <header class="fixed top-0 left-0 right-0 z-40 pointer-events-none">
+        <div class="max-w-7xl mx-auto px-4 sm:px-8 pt-4 flex items-center justify-between">
+            <!-- Brand Sticker Pill -->
+            <a href="#" class="pointer-events-auto inline-flex items-center gap-3 bg-brand-asphalt/90 backdrop-blur-md border border-white/15 pl-2 pr-4 py-1.5 rounded-full shadow-2xl hover:border-brand-red transition-colors group">
+                <div class="w-9 h-9 rounded-full bg-white flex items-center justify-center p-1 overflow-hidden">
+                    <img src="logo.jpg" alt="No Xap Howell Wraps" class="w-full h-full object-contain"
+                         onerror="this.onerror=null; this.src='https://placehold.co/100x100/9B1C1C/FFFFFF?text=NX';">
+                </div>
+                <div class="leading-none">
+                    <span class="font-script text-lg text-white group-hover:text-brand-brightred transition-colors block">No Xap Howell Wraps</span>
+                </div>
+            </a>
+
+            <!-- Floating Nav Links & Instant Call Trigger -->
+            <div class="pointer-events-auto flex items-center gap-2 sm:gap-4">
+                <nav class="hidden md:flex items-center gap-6 bg-brand-asphalt/85 backdrop-blur-md border border-white/10 px-6 py-2.5 rounded-full text-xs font-bold uppercase tracking-widest text-gray-300">
+                    <a href="#showcase" class="hover:text-white transition-colors">The Work</a>
+                    <a href="#about" class="hover:text-white transition-colors">About Us</a>
+                    <a href="#card" class="hover:text-white transition-colors">Contact</a>
+                </nav>
+
+                <a href="tel:9123478710" 
+                   class="inline-flex items-center gap-2.5 bg-brand-red hover:bg-brand-brightred text-white font-display tracking-wider text-base sm:text-lg px-5 py-2.5 rounded-full shadow-lg shadow-black/60 border border-white/20 transition-all hover:scale-105 active:scale-95">
+                    <i class="fa-solid fa-phone text-xs"></i>
+                    <span>912-347-8710</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- =========================================================
+         1. HERO SECTION: Full-Bleed Architectural Poster & Diagonal Slash
+    ========================================================== -->
+    <section class="relative min-h-screen flex items-center pt-24 pb-24 sm:pb-32 siding-lines overflow-hidden clip-slash-bottom">
+        
+        <!-- Diagonal Crimson Paint/Banner Slash Across Background -->
+        <div class="absolute inset-0 pointer-events-none overflow-hidden">
+            <div class="absolute -right-24 top-1/4 w-[130%] h-56 sm:h-72 bg-brand-red/90 -rotate-6 transform origin-center shadow-2xl border-y-4 border-white/15"></div>
+            <!-- Giant Watermark Stencil Typography in Background -->
+            <div class="absolute -bottom-8 left-4 font-display text-[22vw] leading-none text-white/[0.03] select-none tracking-tighter uppercase">
+                HOWELL
+            </div>
+        </div>
+
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-8 w-full">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-6 items-center">
+                
+                <!-- Left Column: Bold Poster Typography & Slogan -->
+                <div class="lg:col-span-7 space-y-6 text-left">
+                    <!-- Oversized Stacked Display Headline -->
+                    <div class="space-y-1">
+                        <p class="font-script text-3xl sm:text-5xl text-white drop-shadow-[0_4px_10px_rgba(0,0,0,0.8)] -rotate-1">
+                            No Xap Howell Wraps
+                        </p>
+                        <h1 class="font-display text-6xl sm:text-8xl xl:text-[6.5rem] uppercase leading-[0.88] tracking-tight text-white drop-shadow-[0_6px_0_#0D0D0F]">
+                            BUILT CLEAN.<br>
+                            <span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-gray-200 to-brand-slate">WRAPPED TIGHT.</span>
+                        </h1>
+                    </div>
+
+                    <!-- Trade Specialties Strip (Unboxed inline tags) -->
+                    <div class="flex flex-wrap items-center gap-x-4 gap-y-2 text-sm sm:text-base font-bold uppercase tracking-widest text-white pt-1">
+                        <span class="bg-brand-asphalt px-3 py-1 border border-white/20">Vinyl Siding</span>
+                        <span class="text-brand-brightred font-display text-xl">/</span>
+                        <span class="bg-brand-asphalt px-3 py-1 border border-white/20">Framing</span>
+                        <span class="text-brand-brightred font-display text-xl">/</span>
+                        <span class="bg-brand-asphalt px-3 py-1 border border-white/20">Total Mobile Home Work</span>
+                        <span class="text-brand-brightred font-display text-xl">/</span>
+                        <span class="bg-brand-asphalt px-3 py-1 border border-white/20">And More</span>
+                    </div>
+
+                    <!-- Official Business Card Slogan -->
+                    <p class="max-w-xl text-lg sm:text-2xl font-medium text-gray-100 leading-snug bg-brand-asphalt/85 backdrop-blur-md p-4 sm:p-5 border-l-4 border-white shadow-xl">
+                        &ldquo;Great work and reasonable prices. <span class="font-bold text-white underline decoration-brand-red decoration-4 underline-offset-4">We are just one call away!</span>&rdquo;
+                    </p>
+
+                    <!-- Tactile Street-Poster CTAs -->
+                    <div class="flex flex-wrap items-center gap-4 pt-2">
+                        <a href="tel:9123478710" 
+                           class="inline-flex items-center gap-3 bg-white hover:bg-brand-chalk text-brand-asphalt font-display text-xl sm:text-2xl tracking-wider px-8 py-4 poster-shadow transition-transform hover:-translate-y-1">
+                            <i class="fa-solid fa-phone-volume text-brand-red"></i>
+                            <span>CALL 912-347-8710</span>
+                        </a>
+
+                        <a href="#showcase" 
+                           class="inline-flex items-center gap-3 bg-brand-asphalt/90 hover:bg-black text-white font-bold text-sm sm:text-base uppercase tracking-widest px-7 py-4 border-2 border-white/30 hover:border-white transition-all">
+                            <span>View The Work</span>
+                            <i class="fa-solid fa-arrow-down-long text-brand-brightred"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Right Column: Wheatpaste Logo Emblem Sticker -->
+                <div class="lg:col-span-5 flex justify-center lg:justify-end">
+                    <div class="relative w-full max-w-sm sm:max-w-md transform rotate-2 hover:rotate-0 transition-transform duration-500">
+                        <!-- Top Masking Tape Decal -->
+                        <div class="tape-strip w-32 h-8 mx-auto -mb-4 relative z-20 -rotate-3"></div>
+                        
+                        <!-- Stark White Vinyl Decal Backing matching logo.jpg -->
+                        <div class="relative bg-white p-6 sm:p-8 shadow-[0_25px_60px_rgba(0,0,0,0.85)] border-4 border-brand-asphalt">
+                            <!-- Corner Registration Marks (Print/Vinyl Shop Aesthetic) -->
+                            <span class="absolute top-2 left-2 w-3 h-3 border-t-2 border-l-2 border-brand-slate"></span>
+                            <span class="absolute top-2 right-2 w-3 h-3 border-t-2 border-r-2 border-brand-slate"></span>
+                            <span class="absolute bottom-2 left-2 w-3 h-3 border-b-2 border-l-2 border-brand-slate"></span>
+                            <span class="absolute bottom-2 right-2 w-3 h-3 border-b-2 border-r-2 border-brand-slate"></span>
+
+                            <img src="logo.jpg" 
+                                 alt="No Xap Howell Wraps Official Logo" 
+                                 class="w-full h-auto object-contain mx-auto"
+                                 onerror="this.onerror=null; this.parentElement.innerHTML='<div class=\'py-10 px-4 text-center border-2 border-dashed border-brand-slate\'><p class=\'font-script text-5xl text-brand-red leading-none\'>No Xap<br>Howell<br><span class=\'text-3xl\'>Wraps</span></p></div>';">
+                        </div>
+
+                        <!-- Bottom Right Tape Decal -->
+                        <div class="tape-strip w-28 h-7 ml-auto mr-6 -mt-3 relative z-20 rotate-6"></div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- =========================================================
+         2. KINETIC CAUTION / STREET TAPE MARQUEE DIVIDER
+    ========================================================== -->
+    <div class="relative z-20 -mt-10 mb-12 transform -rotate-2 scale-105 bg-brand-red border-y-4 border-white shadow-2xl py-3.5 overflow-hidden">
+        <div class="animate-marquee flex items-center gap-8 font-display text-2xl sm:text-3xl uppercase tracking-wider text-white">
+            <span>VINYL SIDING</span>
+            <span class="text-brand-asphalt">&bull;</span>
+            <span>CUSTOM FRAMING</span>
+            <span class="text-brand-asphalt">&bull;</span>
+            <span>TOTAL MOBILE HOME WORK</span>
+            <span class="text-brand-asphalt">&bull;</span>
+            <span>AND MORE</span>
+            <span class="text-brand-asphalt">&bull;</span>
+            <span>HAZLEHURST, GA</span>
+            <span class="text-brand-asphalt">&bull;</span>
+            <span>912-347-8710</span>
+            <span class="text-brand-asphalt">&bull;</span>
+            <!-- Duplicate Set for Seamless Infinite Loop -->
+            <span>VINYL SIDING</span>
+            <span class="text-brand-asphalt">&bull;</span>
+            <span>CUSTOM FRAMING</span>
+            <span class="text-brand-asphalt">&bull;</span>
+            <span>TOTAL MOBILE HOME WORK</span>
+            <span class="text-brand-asphalt">&bull;</span>
+            <span>AND MORE</span>
+            <span class="text-brand-asphalt">&bull;</span>
+            <span>HAZLEHURST, GA</span>
+            <span class="text-brand-asphalt">&bull;</span>
+            <span>912-347-8710</span>
+            <span class="text-brand-asphalt">&bull;</span>
+        </div>
+    </div>
+
+    <!-- =========================================================
+         3. ARTISTIC 'URBAN' LOOKBOOK SHOWCASE (s1.jpg, s2.jpg, s3.jpg, s4.jpg)
+    ========================================================== -->
+    <section id="showcase" class="relative py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-8 scroll-mt-12">
+        
+        <!-- Section Editorial Header -->
+        <div class="mb-14 sm:mb-20">
+            <h2 class="font-display text-5xl sm:text-7xl uppercase tracking-tight text-white leading-none">
+                THE <span class="font-script text-brand-brightred normal-case text-6xl sm:text-8xl px-1">Real</span> WORK
+            </h2>
+        </div>
+
+        <!-- Asymmetric Overlapping Collage (Pure Imagery, Zero Text Overlays) -->
+        <div class="relative grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-10 items-start">
+            
+            <!-- LEFT COLUMN: Staggered Vertical Posters (s1.jpg & s4.jpg) -->
+            <div class="lg:col-span-6 space-y-14">
+                
+                <!-- PIECE 01: s1.jpg -->
+                <div class="relative group">
+                    <div class="tape-strip w-36 h-8 absolute -top-4 left-10 z-20 -rotate-6"></div>
+                    
+                    <div onclick="openLightbox('s1.jpg')"
+                         class="relative bg-brand-concrete p-3 sm:p-4 border-2 border-white/20 poster-shadow cursor-pointer transform -rotate-1 group-hover:rotate-0 transition-all duration-300">
+                        
+                        <div class="relative aspect-[3/4] overflow-hidden bg-black">
+                            <img src="s1.jpg" 
+                                 alt="Project Showcase 1" 
+                                 class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
+                                 onerror="this.onerror=null; this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22675%22 height=%22900%22 viewBox=%220 0 675 900%22><rect width=%22675%22 height=%22900%22 fill=%22%2316161A%22/><path d=%22M0 720 L200 440 L350 610 L510 380 L675 650 L675 900 L0 900 Z%22 fill=%22%2327272A%22/><circle cx=%22510%22 cy=%22220%22 r=%2246%22 fill=%22%239B1C1C%22/></svg>';">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PIECE 04: s4.jpg (Vertical Portrait Frame) -->
+                <div class="relative group lg:w-11/12 lg:ml-auto">
+                    <div class="tape-strip w-32 h-7 absolute -top-3.5 right-10 z-20 rotate-3"></div>
+                    
+                    <div onclick="openLightbox('s4.jpg')"
+                         class="relative bg-brand-concrete p-3 sm:p-4 border-2 border-white/20 poster-shadow-white cursor-pointer transform rotate-1 group-hover:rotate-0 transition-all duration-300">
+                        
+                        <div class="relative aspect-[3/4] overflow-hidden bg-black">
+                            <img src="s4.jpg" 
+                                 alt="Project Showcase 4" 
+                                 class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
+                                 onerror="this.onerror=null; this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22675%22 height=%22900%22 viewBox=%220 0 675 900%22><rect width=%22675%22 height=%22900%22 fill=%22%231A1A20%22/><path d=%22M0 700 L180 460 L340 620 L490 360 L675 630 L675 900 L0 900 Z%22 fill=%22%232C2C34%22/><circle cx=%22490%22 cy=%22210%22 r=%2244%22 fill=%22%239B1C1C%22/></svg>';">
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- RIGHT COLUMN: Offset Staggered Vertical Posters (s2.jpg & s3.jpg) -->
+            <div class="lg:col-span-6 space-y-14 lg:mt-20">
+                
+                <!-- PIECE 02: s2.jpg -->
+                <div class="relative group lg:w-11/12 z-10">
+                    <div class="tape-strip w-28 h-7 absolute -top-3.5 right-8 z-20 rotate-6"></div>
+                    
+                    <div onclick="openLightbox('s2.jpg')"
+                         class="relative bg-brand-concrete p-3 sm:p-4 border-2 border-white/20 poster-shadow-white cursor-pointer transform rotate-2 group-hover:rotate-0 transition-all duration-300">
+                        
+                        <div class="relative aspect-[3/4] overflow-hidden bg-black">
+                            <img src="s2.jpg" 
+                                 alt="Project Showcase 2" 
+                                 class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
+                                 onerror="this.onerror=null; this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22675%22 height=%22900%22 viewBox=%220 0 675 900%22><rect width=%22675%22 height=%22900%22 fill=%22%231F1F24%22/><path d=%22M0 710 L190 450 L340 600 L480 370 L675 640 L675 900 L0 900 Z%22 fill=%22%232E2E34%22/><circle cx=%22480%22 cy=%22200%22 r=%2242%22 fill=%22%239B1C1C%22/></svg>';">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PIECE 03: s3.jpg -->
+                <div class="relative group">
+                    <div class="tape-strip w-32 h-7 absolute -top-3.5 left-6 z-20 -rotate-3"></div>
+                    
+                    <div onclick="openLightbox('s3.jpg')"
+                         class="relative bg-brand-concrete p-3 sm:p-4 border-2 border-white/20 poster-shadow cursor-pointer transform -rotate-2 group-hover:rotate-0 transition-all duration-300">
+                        
+                        <div class="relative aspect-[3/4] overflow-hidden bg-black">
+                            <img src="s3.jpg" 
+                                 alt="Project Showcase 3" 
+                                 class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
+                                 onerror="this.onerror=null; this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22675%22 height=%22900%22 viewBox=%220 0 675 900%22><rect width=%22675%22 height=%22900%22 fill=%22%2318181C%22/><path d=%22M0 690 L175 440 L330 590 L475 360 L675 620 L675 900 L0 900 Z%22 fill=%22%23292930%22/><circle cx=%22475%22 cy=%22200%22 r=%2244%22 fill=%22%239B1C1C%22/></svg>';">
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- =========================================================
+         4. ABOUT US & DIGITAL BUSINESS CARD SPLIT
+    ========================================================== -->
+    <section id="about" class="relative bg-brand-chalk text-brand-asphalt pt-24 pb-20 sm:pt-32 sm:pb-28 clip-slash-top siding-lines scroll-mt-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-8">
+            
+            <!-- Asymmetric Editorial Bio + Portrait -->
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center mb-20 sm:mb-28">
+                
+                <!-- Portrait Frame (clarence.jpg) -->
+                <div class="lg:col-span-5 relative max-w-md mx-auto w-full">
+                    <!-- Crimson Offset Backing -->
+                    <div class="absolute inset-0 bg-brand-red transform translate-x-3 translate-y-3 sm:translate-x-5 sm:translate-y-5"></div>
+                    
+                    <div class="relative bg-brand-asphalt p-2.5 border-2 border-brand-asphalt">
+                        <div class="aspect-[4/4] overflow-hidden bg-zinc-900">
+                            <img src="clarence.jpg" 
+                                 alt="Clarence Howell - Owner of No Xap Howell Wraps" 
+                                 class="w-full h-full object-cover object-top"
+                                 onerror="this.onerror=null; this.src='https://placehold.co/600x600/16161A/FFFFFF?text=Clarence+Howell';">
+                        </div>
+                        
+                        <!-- Stencil Owner Stamp Overlapping Bottom Edge -->
+                        <div class="absolute -bottom-5 left-4 right-4 bg-brand-asphalt text-white px-5 py-3 border-l-4 border-brand-red shadow-xl flex items-center justify-between">
+                            <div>
+                                <p class="font-display text-xl tracking-wider uppercase leading-none">Clarence Howell</p>
+                                <p class="text-[11px] font-bold uppercase tracking-[0.2em] text-gray-400 mt-1">Owner &amp; Operator</p>
+                            </div>
+                            <span class="font-script text-brand-brightred text-lg">Hazlehurst, GA</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Minimal High-Impact Bio -->
+                <div class="lg:col-span-7 space-y-6 pt-4 lg:pt-0">
+                    <h2 class="font-display text-5xl sm:text-7xl uppercase leading-[0.92] text-brand-asphalt">
+                        ABOUT <span class="text-brand-red">US</span>
+                    </h2>
+
+                    <p class="text-lg sm:text-xl font-medium text-gray-800 leading-relaxed max-w-2xl">
+                        Owned and operated by <strong>Clarence Howell</strong> right out of <strong>Hazlehurst, GA</strong>, No Xap Howell Wraps stands behind every board nailed and every panel hung.
+                    </p>
+
+                    <p class="text-base text-gray-600 leading-relaxed max-w-2xl">
+                        From crisp vinyl siding wraps and ground-up framing to complete mobile home renovations and more, you deal directly with the owner—getting dependable workmanship and fair pricing without the runaround.
+                    </p>
+                </div>
+            </div>
+
+            <!-- =========================================================
+                 5. INTERACTIVE DIGITAL BUSINESS CARD & DIRECT ACTION BLOCK
+            ========================================================== -->
+            <div id="card" class="scroll-mt-24 relative bg-brand-asphalt text-white p-6 sm:p-12 lg:p-14 poster-shadow border-2 border-brand-asphalt overflow-hidden">
+                <!-- Diagonal Crimson Corner Accent -->
+                <div class="absolute -right-16 -top-16 w-48 h-48 bg-brand-red rotate-45 pointer-events-none"></div>
+
+                <div class="relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+                    
+                    <!-- Business Card Front Details -->
+                    <div class="lg:col-span-6 space-y-5">
+                        <div class="flex items-center gap-3">
+                            <img src="logo.jpg" alt="Logo" class="w-14 h-14 object-contain bg-white p-1.5"
+                                 onerror="this.onerror=null; this.src='https://placehold.co/100x100/FFFFFF/9B1C1C?text=NX';">
+                            <div>
+                                <h3 class="font-script text-3xl sm:text-4xl text-white leading-none">No Xap Howell Wraps</h3>
+                                <p class="text-xs font-bold uppercase tracking-[0.2em] text-brand-slate mt-1">Clarence Howell &bull; Hazlehurst, GA</p>
+                            </div>
+                        </div>
+
+                        <p class="text-lg sm:text-xl font-bold text-gray-200 border-l-4 border-brand-red pl-4">
+                            &ldquo;Great work and reasonable prices. We are just one call away!&rdquo;
+                        </p>
+
+                        <!-- Phone Display & Quick Copy -->
+                        <div class="flex flex-wrap items-center gap-3 pt-1">
+                            <span class="font-display text-3xl sm:text-4xl tracking-wider text-white">912-347-8710</span>
+
+                            <button type="button" onclick="copyPhone()"
+                                    class="inline-flex items-center gap-2 bg-white/10 hover:bg-white/20 text-white text-xs font-bold uppercase tracking-widest px-4 py-2.5 border border-white/20 transition-colors">
+                                <i class="fa-regular fa-copy"></i>
+                                <span id="copyLabel">Copy #</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Direct Call, Text & Facebook Action Block -->
+                    <div class="lg:col-span-6 bg-brand-concrete p-6 sm:p-8 border border-white/15 space-y-4">
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <!-- Direct Call CTA -->
+                            <a href="tel:9123478710"
+                               class="w-full bg-brand-red hover:bg-brand-brightred text-white font-display text-2xl tracking-wider uppercase py-4 px-5 transition-all hover:scale-[1.02] flex items-center justify-center gap-3 border border-white/20 shadow-lg">
+                                <i class="fa-solid fa-phone text-base"></i>
+                                <span>Call Now</span>
+                            </a>
+
+                            <!-- Direct SMS / Text CTA -->
+                            <a href="sms:9123478710"
+                               class="w-full bg-white hover:bg-gray-200 text-brand-asphalt font-display text-2xl tracking-wider uppercase py-4 px-5 transition-all hover:scale-[1.02] flex items-center justify-center gap-3 shadow-lg">
+                                <i class="fa-solid fa-comment-sms text-brand-red text-lg"></i>
+                                <span>Text Us</span>
+                            </a>
+                        </div>
+
+                        <!-- Prominent Facebook Page Link -->
+                        <a href="https://www.facebook.com/share/1A5urzEGqt/?mibextid=wwXlfr"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           class="w-full bg-[#1877F2] hover:bg-[#166FE5] text-white font-display text-xl sm:text-2xl tracking-wider uppercase py-4 px-6 transition-all hover:scale-[1.01] flex items-center justify-center gap-3 border border-white/20 shadow-lg">
+                            <i class="fa-brands fa-facebook-f text-lg"></i>
+                            <span>Follow &amp; Message On Facebook</span>
+                            <i class="fa-solid fa-arrow-up-right-from-square text-xs opacity-80"></i>
+                        </a>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Minimal Dark Footer -->
+    <footer class="bg-brand-asphalt border-t border-white/10 py-8 px-4 sm:px-8 text-center sm:text-left">
+        <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4 text-xs font-bold uppercase tracking-widest text-gray-500">
+            <div class="space-y-1">
+                <p>&copy; <span id="currentYear"></span> No Xap Howell Wraps &bull; Clarence Howell</p>
+                <p class="text-[11px] text-gray-500">
+                    Site by <a href="https://bradshawworks.com" target="_blank" rel="noopener noreferrer" class="text-gray-300 hover:text-brand-brightred underline decoration-brand-red underline-offset-4 transition-colors">Bradshawworks.com</a>
+                </p>
+            </div>
+            <p class="text-gray-300">Great work and reasonable prices. We are just one call away! &bull; <a href="tel:9123478710" class="text-white hover:text-brand-brightred">912-347-8710</a></p>
+        </div>
+    </footer>
+
+    <!-- Full-Screen Lightbox Viewer for Showcase Posters (Image Only) -->
+    <div id="lightbox" onclick="closeLightbox()" class="fixed inset-0 z-50 hidden bg-black/95 backdrop-blur-md flex items-center justify-center p-4 sm:p-8">
+        <div onclick="event.stopPropagation()" class="relative max-w-4xl w-full bg-brand-concrete border-2 border-white/25 poster-shadow overflow-hidden">
+            <button onclick="closeLightbox()" aria-label="Close modal"
+                    class="absolute top-3 right-3 z-20 w-10 h-10 bg-brand-red hover:bg-brand-brightred text-white flex items-center justify-center transition-colors">
+                <i class="fa-solid fa-xmark text-lg"></i>
+            </button>
+
+            <div class="bg-black flex items-center justify-center">
+                <img id="lbImage" src="" alt="Showcase Detail" class="w-full max-h-[82vh] object-contain">
+            </div>
+        </div>
+    </div>
+
+    <!-- Custom Toast Notification -->
+    <div id="toast" class="fixed bottom-6 right-6 z-50 translate-y-24 opacity-0 transition-all duration-300 bg-brand-asphalt text-white border-l-4 border-brand-red px-5 py-3.5 shadow-2xl text-xs font-bold uppercase tracking-widest flex items-center gap-3">
+        <i class="fa-solid fa-check text-brand-brightred"></i>
+        <span id="toastText">Number Copied</span>
+    </div>
+
+    <script>
+        document.getElementById('currentYear').textContent = new Date().getFullYear();
+
+        // Clipboard Copy with iFrame-safe execCommand
+        function copyPhone() {
+            const num = '912-347-8710';
+            const el = document.createElement('input');
+            el.value = num;
+            document.body.appendChild(el);
+            el.select();
+            try {
+                document.execCommand('copy');
+                triggerToast('Copied 912-347-8710');
+                const lbl = document.getElementById('copyLabel');
+                lbl.textContent = 'Copied!';
+                setTimeout(() => { lbl.textContent = 'Copy #'; }, 2500);
+            } catch (err) {
+                triggerToast('Call 912-347-8710');
+            }
+            document.body.removeChild(el);
+        }
+
+        // Toast Feedback
+        function triggerToast(msg) {
+            const toast = document.getElementById('toast');
+            document.getElementById('toastText').textContent = msg;
+            toast.classList.remove('translate-y-24', 'opacity-0');
+            setTimeout(() => {
+                toast.classList.add('translate-y-24', 'opacity-0');
+            }, 3000);
+        }
+
+        // Lightbox Controls (Image Only)
+        function openLightbox(src) {
+            const lb = document.getElementById('lightbox');
+            const img = document.getElementById('lbImage');
+            img.src = src;
+            img.onerror = function() {
+                this.onerror = null;
+                this.src = 'data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%221000%22 height=%22700%22 viewBox=%220 0 1000 700%22><rect width=%221000%22 height=%22700%22 fill=%22%2316161A%22/><path d=%22M0 550 L300 320 L520 480 L740 270 L1000 500 L1000 700 L0 700 Z%22 fill=%22%2327272A%22/><circle cx=%22760%22 cy=%22180%22 r=%2250%22 fill=%22%239B1C1C%22/></svg>';
+            };
+            lb.classList.remove('hidden');
+        }
+
+        function closeLightbox() {
+            document.getElementById('lightbox').classList.add('hidden');
+        }
+
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') closeLightbox();
+        });
+    </script>
+</body>
+</html>
